@@ -141,3 +141,4 @@ namespace Assinment_MVC3.Models
         public string? Photo { get; set; }
     }
 }
+
