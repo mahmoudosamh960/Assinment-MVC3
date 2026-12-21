@@ -7,3 +7,4 @@ namespace Assinment_MVC3.Repositories
         Task<bool> HasActiveOrUpcomingMembershipAsync(int planId);
     }
 }
+
