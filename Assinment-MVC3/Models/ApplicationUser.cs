@@ -9,3 +9,4 @@ namespace Assinment_MVC3.Models
         public string LastName { get; set; } = string.Empty;
     }
 }
+
