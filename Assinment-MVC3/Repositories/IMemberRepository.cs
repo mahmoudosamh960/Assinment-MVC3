@@ -13,3 +13,4 @@ namespace Assinment_MVC3.Repositories
         Task<bool> HasActiveMembershipAsync(int memberId);
     }
 }
+
