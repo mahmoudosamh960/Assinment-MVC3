@@ -19,3 +19,4 @@ namespace Assinment_MVC3.Models
         public DateTime UpdatedAt { get; set; }
     }
 }
+
