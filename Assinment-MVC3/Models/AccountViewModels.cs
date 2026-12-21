@@ -51,3 +51,4 @@ namespace Assinment_MVC3.Models
         public string ConfirmPassword { get; set; } = string.Empty;
     }
 }
+
