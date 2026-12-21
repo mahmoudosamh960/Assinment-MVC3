@@ -12,3 +12,4 @@ namespace Assinment_MVC3.Models
         Swimming = 8
     }
 }
+
