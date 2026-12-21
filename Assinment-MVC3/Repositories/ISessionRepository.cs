@@ -11,3 +11,4 @@ namespace Assinment_MVC3.Repositories
         Task<bool> HasOverlapAsync(int trainerId, DateTime start, DateTime end, int? excludeId);
     }
 }
+
